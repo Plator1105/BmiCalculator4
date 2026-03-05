@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Body Mass Index Calculator</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body style="margin: 0; background-color: bisque;">
+          <div class="card">
+          <div style="box-shadow: 0, 4 , 8, 12, black;" class="input-group">
+             <div class="col-md-6 col-lg-4 p-3">
+                <div style="margin-top: 25%;" class="position-absolute top-50 start-50 translate-middle">
+               
+             <h1>Calculate your BMI (Body Mass Index)</h1>
+
+  <input style="margin: 10px;" id="weight" type="text" class="form-control" placeholder="Enter your weight (kg)">
+
+  <input style="margin: 10px;" id="height" type="text" class="form-control" placeholder="Enter your height (meters)">
+
+  <button style="float: left;" data-bs-toggle="modal" data-bs-target="#myModal"
+  id="Bmi" onclick="calculate()" type="button"
+   class="btn btn-outline-secondary">Calculate your Bmi</button>
+
+  <script src="Bmicalc.js"></script> 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+ 
+</div>
+  </div> 
+</div>
+          </div>
+</body>
+</html>
